@@ -10,6 +10,7 @@
 		187F15EC30DE563600F586E1 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 187F15E930DE563600F586E1 /* ContentView.swift */; };
 		187F15ED30DE563600F586E1 /* ShoppingAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 187F15EA30DE563600F586E1 /* ShoppingAppApp.swift */; };
 		187F15EE30DE563600F586E1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 187F15E830DE563600F586E1 /* Assets.xcassets */; };
+		187F15F230DE5A7300F586E1 /* ProductListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 187F15F130DE5A7300F586E1 /* ProductListView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -17,6 +18,7 @@
 		187F15E830DE563600F586E1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		187F15E930DE563600F586E1 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		187F15EA30DE563600F586E1 /* ShoppingAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingAppApp.swift; sourceTree = "<group>"; };
+		187F15F130DE5A7300F586E1 /* ProductListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductListView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -47,11 +49,28 @@
 		187F15EB30DE563600F586E1 /* ShoppingApp */ = {
 			isa = PBXGroup;
 			children = (
+				187F15EF30DE59DE00F586E1 /* Features */,
 				187F15E830DE563600F586E1 /* Assets.xcassets */,
 				187F15E930DE563600F586E1 /* ContentView.swift */,
 				187F15EA30DE563600F586E1 /* ShoppingAppApp.swift */,
 			);
 			path = ShoppingApp;
+			sourceTree = "<group>";
+		};
+		187F15EF30DE59DE00F586E1 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				187F15F030DE59E500F586E1 /* ProductList */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		187F15F030DE59E500F586E1 /* ProductList */ = {
+			isa = PBXGroup;
+			children = (
+				187F15F130DE5A7300F586E1 /* ProductListView.swift */,
+			);
+			path = ProductList;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -119,6 +138,7 @@
 		187F15D630DE562E00F586E1 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			files = (
+				187F15F230DE5A7300F586E1 /* ProductListView.swift in Sources */,
 				187F15EC30DE563600F586E1 /* ContentView.swift in Sources */,
 				187F15ED30DE563600F586E1 /* ShoppingAppApp.swift in Sources */,
 			);

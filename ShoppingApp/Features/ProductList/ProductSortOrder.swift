@@ -30,4 +30,11 @@ struct ProductSorter {
             }
         }
     }
+
+    static func sortByName(products: [Product]) -> [Product] {
+        products.sorted {
+            $0.name < $1.name
+        }
+    }
 }
+

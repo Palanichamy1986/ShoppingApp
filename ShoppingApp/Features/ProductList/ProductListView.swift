@@ -16,7 +16,7 @@ struct Product: Identifiable {
 struct ProductDataProvider {
     static func fetchProducts() -> [Product] {
         return [
-            Product(id: 1, name: "iPhone 17", price: 79999),
+            Product(id: 1, name: "iPhone 17 Air", price: 84999),
             Product(id: 2, name: "MacBook Air", price: 99999),
             Product(id: 3, name: "AirPods", price: 19999),
             Product(id: 4, name: "Apple Watch", price: 39999)

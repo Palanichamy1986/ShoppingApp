@@ -13,6 +13,7 @@
 		187F15F230DE5A7300F586E1 /* ProductListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 187F15F130DE5A7300F586E1 /* ProductListView.swift */; };
 		187F15F430DE65FB00F586E1 /* ProductCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 187F15F330DE65FB00F586E1 /* ProductCategory.swift */; };
 		187F15F830DE6A9900F586E1 /* ProductSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 187F15F730DE6A9900F586E1 /* ProductSearch.swift */; };
+		187F15F630DE678300F586E1 /* ProductSortOrder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 187F15F530DE678300F586E1 /* ProductSortOrder.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -23,6 +24,7 @@
 		187F15F130DE5A7300F586E1 /* ProductListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductListView.swift; sourceTree = "<group>"; };
 		187F15F330DE65FB00F586E1 /* ProductCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductCategory.swift; sourceTree = "<group>"; };
 		187F15F730DE6A9900F586E1 /* ProductSearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductSearch.swift; sourceTree = "<group>"; };
+		187F15F530DE678300F586E1 /* ProductSortOrder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductSortOrder.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -75,6 +77,7 @@
 				187F15F130DE5A7300F586E1 /* ProductListView.swift */,
 				187F15F330DE65FB00F586E1 /* ProductCategory.swift */,
 				187F15F730DE6A9900F586E1 /* ProductSearch.swift */,
+				187F15F530DE678300F586E1 /* ProductSortOrder.swift */,
 			);
 			path = ProductList;
 			sourceTree = "<group>";
@@ -148,6 +151,7 @@
 				187F15EC30DE563600F586E1 /* ContentView.swift in Sources */,
 				187F15ED30DE563600F586E1 /* ShoppingAppApp.swift in Sources */,
 				187F15F830DE6A9900F586E1 /* ProductSearch.swift in Sources */,
+				187F15F630DE678300F586E1 /* ProductSortOrder.swift in Sources */,
 				187F15F430DE65FB00F586E1 /* ProductCategory.swift in Sources */,
 			);
 		};

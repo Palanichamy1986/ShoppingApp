@@ -13,13 +13,23 @@ struct Product: Identifiable {
     let price: Double
 }
 
+struct ProductDataProvider {
+    static func fetchProducts() -> [Product] {
+        return [
+            Product(id: 1, name: "iPhone 17", price: 79999),
+            Product(id: 2, name: "MacBook Air", price: 99999),
+            Product(id: 3, name: "AirPods", price: 19999),
+            Product(id: 4, name: "Apple Watch", price: 39999)
+        ]
+    }
+}
+
 struct ProductList {
-    let products: [Product] = [
-        Product(id: 1, name: "iPhone 17", price: 79999),
-        Product(id: 2, name: "MacBook Air", price: 99999),
-        Product(id: 3, name: "AirPods", price: 19999),
-        Product(id: 4, name: "Apple Watch", price: 39999)
-    ]
+    let products: [Product]
+
+    init() {
+        self.products = ProductDataProvider.fetchProducts()
+    }
 }
 
 struct ProductListView: View {
